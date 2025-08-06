@@ -1,0 +1,2856 @@
+[
+  {
+    "id": "P0001",
+    "name": "Rodriguez, Figueroa and Sanchez Smartwatch",
+    "category": "Smartwatch",
+    "price": 5277,
+    "features": [
+      "Sleep Tracking",
+      "Heart Rate Monitor",
+      "Waterproof",
+      "SpO2",
+      "Bluetooth"
+    ],
+    "brand": "Doyle Ltd",
+    "availability": true,
+    "specifications": {
+      "warranty": "3 year(s)",
+      "color": "YellowGreen",
+      "model": "cb-196"
+    }
+  },
+  {
+    "id": "P0002",
+    "name": "Robinson PLC Laptop",
+    "category": "Laptop",
+    "price": 6164,
+    "features": [
+      "8GB RAM",
+      "512GB SSD",
+      "Full HD"
+    ],
+    "brand": "Johnson, Gonzalez and Santos",
+    "availability": true,
+    "specifications": {
+      "warranty": "3 year(s)",
+      "color": "YellowGreen",
+      "model": "Lr-637"
+    }
+  },
+  {
+    "id": "P0003",
+    "name": "Blake and Sons Headphones",
+    "category": "Headphones",
+    "price": 73425,
+    "features": [
+      "Bluetooth 5.0",
+      "Foldable",
+      "Over-Ear",
+      "Noise Cancellation"
+    ],
+    "brand": "Henderson, Ramirez and Lewis",
+    "availability": true,
+    "specifications": {
+      "warranty": "3 year(s)",
+      "color": "MediumSlateBlue",
+      "model": "gw-116"
+    }
+  },
+  {
+    "id": "P0004",
+    "name": "Munoz-Roman Laptop",
+    "category": "Laptop",
+    "price": 46596,
+    "features": [
+      "512GB SSD",
+      "Windows 11",
+      "Intel i5",
+      "8GB RAM"
+    ],
+    "brand": "Stevens, Martinez and Nielsen",
+    "availability": true,
+    "specifications": {
+      "warranty": "2 year(s)",
+      "color": "Cyan",
+      "model": "xK-849"
+    }
+  },
+  {
+    "id": "P0005",
+    "name": "Bush Inc Smartwatch",
+    "category": "Smartwatch",
+    "price": 49051,
+    "features": [
+      "Waterproof",
+      "Sleep Tracking",
+      "SpO2",
+      "Bluetooth"
+    ],
+    "brand": "Perez, Roberts and Miller",
+    "availability": false,
+    "specifications": {
+      "warranty": "3 year(s)",
+      "color": "Lavender",
+      "model": "DO-164"
+    }
+  },
+  {
+    "id": "P0006",
+    "name": "Martin-Kelly Smartwatch",
+    "category": "Smartwatch",
+    "price": 51614,
+    "features": [
+      "Waterproof",
+      "Sleep Tracking",
+      "Bluetooth"
+    ],
+    "brand": "Adams, Zuniga and Wong",
+    "availability": true,
+    "specifications": {
+      "warranty": "3 year(s)",
+      "color": "FloralWhite",
+      "model": "Dy-832"
+    }
+  },
+  {
+    "id": "P0007",
+    "name": "Mayo-Bowman Smartwatch",
+    "category": "Smartwatch",
+    "price": 8005,
+    "features": [
+      "Heart Rate Monitor",
+      "Sleep Tracking",
+      "SpO2",
+      "Step Counter",
+      "Waterproof"
+    ],
+    "brand": "Robinson, Nguyen and Tate",
+    "availability": false,
+    "specifications": {
+      "warranty": "2 year(s)",
+      "color": "Chartreuse",
+      "model": "zr-305"
+    }
+  },
+  {
+    "id": "P0008",
+    "name": "Clark PLC Laptop",
+    "category": "Laptop",
+    "price": 49818,
+    "features": [
+      "Intel i5",
+      "Windows 11",
+      "512GB SSD"
+    ],
+    "brand": "Edwards, Rios and Foster",
+    "availability": false,
+    "specifications": {
+      "warranty": "3 year(s)",
+      "color": "Salmon",
+      "model": "pV-242"
+    }
+  },
+  {
+    "id": "P0009",
+    "name": "Ryan, Burgess and Patterson Smartwatch",
+    "category": "Smartwatch",
+    "price": 24430,
+    "features": [
+      "Bluetooth",
+      "Heart Rate Monitor",
+      "Waterproof",
+      "Step Counter",
+      "Sleep Tracking"
+    ],
+    "brand": "Ross, Robinson and Bright",
+    "availability": false,
+    "specifications": {
+      "warranty": "3 year(s)",
+      "color": "Teal",
+      "model": "hj-710"
+    }
+  },
+  {
+    "id": "P0010",
+    "name": "Moore, Becker and Carlson Tablet",
+    "category": "Tablet",
+    "price": 30784,
+    "features": [
+      "Wi-Fi + LTE",
+      "10.1-inch Display",
+      "Stylus Support",
+      "Expandable Storage",
+      "Android"
+    ],
+    "brand": "James-Ferrell",
+    "availability": false,
+    "specifications": {
+      "warranty": "2 year(s)",
+      "color": "Wheat",
+      "model": "RU-480"
+    }
+  },
+  {
+    "id": "P0011",
+    "name": "Maldonado PLC Smartwatch",
+    "category": "Smartwatch",
+    "price": 29652,
+    "features": [
+      "Bluetooth",
+      "Sleep Tracking",
+      "Heart Rate Monitor",
+      "Waterproof",
+      "Step Counter"
+    ],
+    "brand": "Mack-Peterson",
+    "availability": false,
+    "specifications": {
+      "warranty": "3 year(s)",
+      "color": "LightYellow",
+      "model": "aU-627"
+    }
+  },
+  {
+    "id": "P0012",
+    "name": "Baker, Mason and White Laptop",
+    "category": "Laptop",
+    "price": 20725,
+    "features": [
+      "512GB SSD",
+      "Windows 11",
+      "Intel i5",
+      "Backlit Keyboard"
+    ],
+    "brand": "Harrell LLC",
+    "availability": false,
+    "specifications": {
+      "warranty": "3 year(s)",
+      "color": "Tan",
+      "model": "xW-932"
+    }
+  },
+  {
+    "id": "P0013",
+    "name": "Ryan PLC Laptop",
+    "category": "Laptop",
+    "price": 49446,
+    "features": [
+      "512GB SSD",
+      "Full HD",
+      "Backlit Keyboard"
+    ],
+    "brand": "George Group",
+    "availability": true,
+    "specifications": {
+      "warranty": "1 year(s)",
+      "color": "Azure",
+      "model": "pd-154"
+    }
+  },
+  {
+    "id": "P0014",
+    "name": "Humphrey Inc Smartwatch",
+    "category": "Smartwatch",
+    "price": 22032,
+    "features": [
+      "Heart Rate Monitor",
+      "Step Counter",
+      "SpO2",
+      "Bluetooth",
+      "Sleep Tracking"
+    ],
+    "brand": "Dennis Inc",
+    "availability": false,
+    "specifications": {
+      "warranty": "3 year(s)",
+      "color": "White",
+      "model": "Jk-227"
+    }
+  },
+  {
+    "id": "P0015",
+    "name": "Rose-Obrien Smartphone",
+    "category": "Smartphone",
+    "price": 74511,
+    "features": [
+      "128GB Storage",
+      "Dual SIM",
+      "AMOLED Display"
+    ],
+    "brand": "Hickman Ltd",
+    "availability": false,
+    "specifications": {
+      "warranty": "1 year(s)",
+      "color": "Green",
+      "model": "CH-465"
+    }
+  },
+  {
+    "id": "P0016",
+    "name": "Martinez-Walker Smartphone",
+    "category": "Smartphone",
+    "price": 58984,
+    "features": [
+      "Fast Charging",
+      "Dual SIM",
+      "AMOLED Display"
+    ],
+    "brand": "Smith-Spencer",
+    "availability": true,
+    "specifications": {
+      "warranty": "3 year(s)",
+      "color": "Indigo",
+      "model": "oe-010"
+    }
+  },
+  {
+    "id": "P0017",
+    "name": "Heath Inc Smartwatch",
+    "category": "Smartwatch",
+    "price": 41116,
+    "features": [
+      "Waterproof",
+      "Bluetooth",
+      "Heart Rate Monitor",
+      "SpO2",
+      "Step Counter"
+    ],
+    "brand": "Young, Caldwell and Lewis",
+    "availability": true,
+    "specifications": {
+      "warranty": "3 year(s)",
+      "color": "DarkSeaGreen",
+      "model": "pY-997"
+    }
+  },
+  {
+    "id": "P0018",
+    "name": "Aguirre-Lee Tablet",
+    "category": "Tablet",
+    "price": 2073,
+    "features": [
+      "Wi-Fi + LTE",
+      "Android",
+      "10.1-inch Display",
+      "Expandable Storage",
+      "Stylus Support"
+    ],
+    "brand": "Hopkins LLC",
+    "availability": false,
+    "specifications": {
+      "warranty": "1 year(s)",
+      "color": "Peru",
+      "model": "RP-670"
+    }
+  },
+  {
+    "id": "P0019",
+    "name": "Garcia, Powell and Morgan Smartwatch",
+    "category": "Smartwatch",
+    "price": 33570,
+    "features": [
+      "SpO2",
+      "Bluetooth",
+      "Step Counter",
+      "Waterproof",
+      "Sleep Tracking"
+    ],
+    "brand": "Wright and Sons",
+    "availability": true,
+    "specifications": {
+      "warranty": "3 year(s)",
+      "color": "WhiteSmoke",
+      "model": "lr-726"
+    }
+  },
+  {
+    "id": "P0020",
+    "name": "Wright-Leblanc Laptop",
+    "category": "Laptop",
+    "price": 74062,
+    "features": [
+      "Intel i5",
+      "Full HD",
+      "Backlit Keyboard"
+    ],
+    "brand": "Morton-Chase",
+    "availability": true,
+    "specifications": {
+      "warranty": "3 year(s)",
+      "color": "DarkGreen",
+      "model": "fW-080"
+    }
+  },
+  {
+    "id": "P0021",
+    "name": "Martin Group Headphones",
+    "category": "Headphones",
+    "price": 42856,
+    "features": [
+      "Bass Boosted",
+      "Over-Ear",
+      "Foldable",
+      "20hr Battery"
+    ],
+    "brand": "Lewis-Morales",
+    "availability": false,
+    "specifications": {
+      "warranty": "1 year(s)",
+      "color": "Chocolate",
+      "model": "yq-260"
+    }
+  },
+  {
+    "id": "P0022",
+    "name": "Mitchell-Horton Headphones",
+    "category": "Headphones",
+    "price": 31450,
+    "features": [
+      "Over-Ear",
+      "Noise Cancellation",
+      "Bluetooth 5.0"
+    ],
+    "brand": "Cowan, Peters and Higgins",
+    "availability": true,
+    "specifications": {
+      "warranty": "1 year(s)",
+      "color": "DeepSkyBlue",
+      "model": "dL-343"
+    }
+  },
+  {
+    "id": "P0023",
+    "name": "Daniels, Adkins and Brown Smartwatch",
+    "category": "Smartwatch",
+    "price": 9715,
+    "features": [
+      "SpO2",
+      "Bluetooth",
+      "Sleep Tracking"
+    ],
+    "brand": "Woods, Calhoun and Schmidt",
+    "availability": true,
+    "specifications": {
+      "warranty": "3 year(s)",
+      "color": "Chartreuse",
+      "model": "eM-812"
+    }
+  },
+  {
+    "id": "P0024",
+    "name": "Leonard and Sons Headphones",
+    "category": "Headphones",
+    "price": 38499,
+    "features": [
+      "Foldable",
+      "Bluetooth 5.0",
+      "20hr Battery",
+      "Over-Ear",
+      "Bass Boosted"
+    ],
+    "brand": "Wilson-Zamora",
+    "availability": true,
+    "specifications": {
+      "warranty": "2 year(s)",
+      "color": "LightBlue",
+      "model": "Nf-990"
+    }
+  },
+  {
+    "id": "P0025",
+    "name": "Sandoval-Cunningham Laptop",
+    "category": "Laptop",
+    "price": 26956,
+    "features": [
+      "8GB RAM",
+      "Backlit Keyboard",
+      "Intel i5"
+    ],
+    "brand": "Donovan-Harris",
+    "availability": false,
+    "specifications": {
+      "warranty": "2 year(s)",
+      "color": "Maroon",
+      "model": "iQ-346"
+    }
+  },
+  {
+    "id": "P0026",
+    "name": "Evans, Stewart and Walton Laptop",
+    "category": "Laptop",
+    "price": 9099,
+    "features": [
+      "Windows 11",
+      "8GB RAM",
+      "Full HD",
+      "512GB SSD",
+      "Intel i5"
+    ],
+    "brand": "Smith PLC",
+    "availability": true,
+    "specifications": {
+      "warranty": "1 year(s)",
+      "color": "DarkGreen",
+      "model": "Gq-183"
+    }
+  },
+  {
+    "id": "P0027",
+    "name": "Mahoney Inc Headphones",
+    "category": "Headphones",
+    "price": 26930,
+    "features": [
+      "Foldable",
+      "Bluetooth 5.0",
+      "Bass Boosted",
+      "Noise Cancellation",
+      "20hr Battery"
+    ],
+    "brand": "Wood and Sons",
+    "availability": false,
+    "specifications": {
+      "warranty": "1 year(s)",
+      "color": "Purple",
+      "model": "ZP-849"
+    }
+  },
+  {
+    "id": "P0028",
+    "name": "Smith, Montoya and Evans Smartwatch",
+    "category": "Smartwatch",
+    "price": 60081,
+    "features": [
+      "SpO2",
+      "Bluetooth",
+      "Waterproof",
+      "Step Counter",
+      "Sleep Tracking"
+    ],
+    "brand": "Garcia, Humphrey and Baker",
+    "availability": true,
+    "specifications": {
+      "warranty": "2 year(s)",
+      "color": "DarkMagenta",
+      "model": "sM-824"
+    }
+  },
+  {
+    "id": "P0029",
+    "name": "Robbins and Sons Laptop",
+    "category": "Laptop",
+    "price": 65091,
+    "features": [
+      "Backlit Keyboard",
+      "8GB RAM",
+      "512GB SSD"
+    ],
+    "brand": "Walters, Baker and Freeman",
+    "availability": false,
+    "specifications": {
+      "warranty": "1 year(s)",
+      "color": "CadetBlue",
+      "model": "ca-164"
+    }
+  },
+  {
+    "id": "P0030",
+    "name": "Wise-Walsh Laptop",
+    "category": "Laptop",
+    "price": 36759,
+    "features": [
+      "Intel i5",
+      "Backlit Keyboard",
+      "Full HD",
+      "8GB RAM"
+    ],
+    "brand": "Martin-Ramos",
+    "availability": true,
+    "specifications": {
+      "warranty": "2 year(s)",
+      "color": "Pink",
+      "model": "eS-801"
+    }
+  },
+  {
+    "id": "P0031",
+    "name": "Gardner LLC Headphones",
+    "category": "Headphones",
+    "price": 9664,
+    "features": [
+      "Bass Boosted",
+      "20hr Battery",
+      "Noise Cancellation",
+      "Over-Ear",
+      "Bluetooth 5.0"
+    ],
+    "brand": "Tran, Jordan and Williams",
+    "availability": true,
+    "specifications": {
+      "warranty": "1 year(s)",
+      "color": "Moccasin",
+      "model": "Rp-053"
+    }
+  },
+  {
+    "id": "P0032",
+    "name": "Garcia, Deleon and Henson Tablet",
+    "category": "Tablet",
+    "price": 64492,
+    "features": [
+      "Expandable Storage",
+      "Stylus Support",
+      "10.1-inch Display",
+      "Wi-Fi + LTE",
+      "Android"
+    ],
+    "brand": "Dickson-Brady",
+    "availability": true,
+    "specifications": {
+      "warranty": "1 year(s)",
+      "color": "LavenderBlush",
+      "model": "bl-226"
+    }
+  },
+  {
+    "id": "P0033",
+    "name": "Middleton, Patton and Jenkins Tablet",
+    "category": "Tablet",
+    "price": 10906,
+    "features": [
+      "Stylus Support",
+      "Android",
+      "10.1-inch Display",
+      "Wi-Fi + LTE",
+      "Expandable Storage"
+    ],
+    "brand": "Shields, Cochran and Adams",
+    "availability": true,
+    "specifications": {
+      "warranty": "3 year(s)",
+      "color": "DarkMagenta",
+      "model": "om-607"
+    }
+  },
+  {
+    "id": "P0034",
+    "name": "Bailey-Hoover Smartwatch",
+    "category": "Smartwatch",
+    "price": 56947,
+    "features": [
+      "Waterproof",
+      "Bluetooth",
+      "Sleep Tracking",
+      "Heart Rate Monitor",
+      "SpO2"
+    ],
+    "brand": "Walker Ltd",
+    "availability": false,
+    "specifications": {
+      "warranty": "1 year(s)",
+      "color": "GoldenRod",
+      "model": "eX-654"
+    }
+  },
+  {
+    "id": "P0035",
+    "name": "Bell-Hicks Smartphone",
+    "category": "Smartphone",
+    "price": 53875,
+    "features": [
+      "128GB Storage",
+      "AMOLED Display",
+      "Fast Charging"
+    ],
+    "brand": "Zavala, Herrera and Crosby",
+    "availability": false,
+    "specifications": {
+      "warranty": "1 year(s)",
+      "color": "DarkOrange",
+      "model": "qc-429"
+    }
+  },
+  {
+    "id": "P0036",
+    "name": "Carlson LLC Smartwatch",
+    "category": "Smartwatch",
+    "price": 62067,
+    "features": [
+      "Waterproof",
+      "SpO2",
+      "Bluetooth",
+      "Sleep Tracking",
+      "Step Counter"
+    ],
+    "brand": "Hartman, Graham and Joyce",
+    "availability": false,
+    "specifications": {
+      "warranty": "1 year(s)",
+      "color": "DarkOrange",
+      "model": "qc-693"
+    }
+  },
+  {
+    "id": "P0037",
+    "name": "Graham, Meyer and Drake Smartphone",
+    "category": "Smartphone",
+    "price": 11015,
+    "features": [
+      "AMOLED Display",
+      "128GB Storage",
+      "5G"
+    ],
+    "brand": "Ball, Harmon and Lambert",
+    "availability": false,
+    "specifications": {
+      "warranty": "3 year(s)",
+      "color": "Moccasin",
+      "model": "Nu-615"
+    }
+  },
+  {
+    "id": "P0038",
+    "name": "Charles, Cortez and Evans Smartphone",
+    "category": "Smartphone",
+    "price": 71328,
+    "features": [
+      "128GB Storage",
+      "Fingerprint Sensor",
+      "AMOLED Display"
+    ],
+    "brand": "Estrada-Nguyen",
+    "availability": true,
+    "specifications": {
+      "warranty": "1 year(s)",
+      "color": "LightYellow",
+      "model": "AQ-823"
+    }
+  },
+  {
+    "id": "P0039",
+    "name": "Byrd-Orr Smartphone",
+    "category": "Smartphone",
+    "price": 17128,
+    "features": [
+      "128GB Storage",
+      "Fingerprint Sensor",
+      "5G"
+    ],
+    "brand": "Carroll, Sullivan and Bass",
+    "availability": false,
+    "specifications": {
+      "warranty": "2 year(s)",
+      "color": "LimeGreen",
+      "model": "YL-436"
+    }
+  },
+  {
+    "id": "P0040",
+    "name": "Pena, Marshall and Ramos Tablet",
+    "category": "Tablet",
+    "price": 29606,
+    "features": [
+      "Wi-Fi + LTE",
+      "Stylus Support",
+      "5000mAh Battery",
+      "Android",
+      "Expandable Storage"
+    ],
+    "brand": "Dixon Ltd",
+    "availability": false,
+    "specifications": {
+      "warranty": "1 year(s)",
+      "color": "FloralWhite",
+      "model": "QO-148"
+    }
+  },
+  {
+    "id": "P0041",
+    "name": "Rogers, Cardenas and Potter Smartwatch",
+    "category": "Smartwatch",
+    "price": 57517,
+    "features": [
+      "SpO2",
+      "Bluetooth",
+      "Sleep Tracking",
+      "Waterproof"
+    ],
+    "brand": "Collins, Drake and Hernandez",
+    "availability": false,
+    "specifications": {
+      "warranty": "1 year(s)",
+      "color": "Brown",
+      "model": "Xe-379"
+    }
+  },
+  {
+    "id": "P0042",
+    "name": "Perry-Soto Laptop",
+    "category": "Laptop",
+    "price": 74308,
+    "features": [
+      "Backlit Keyboard",
+      "Full HD",
+      "8GB RAM",
+      "Windows 11",
+      "Intel i5"
+    ],
+    "brand": "Higgins Group",
+    "availability": true,
+    "specifications": {
+      "warranty": "3 year(s)",
+      "color": "Snow",
+      "model": "PS-632"
+    }
+  },
+  {
+    "id": "P0043",
+    "name": "Stafford Inc Smartwatch",
+    "category": "Smartwatch",
+    "price": 50392,
+    "features": [
+      "Waterproof",
+      "Heart Rate Monitor",
+      "Step Counter",
+      "SpO2",
+      "Sleep Tracking"
+    ],
+    "brand": "Robinson-Brock",
+    "availability": false,
+    "specifications": {
+      "warranty": "2 year(s)",
+      "color": "Tomato",
+      "model": "ph-708"
+    }
+  },
+  {
+    "id": "P0044",
+    "name": "Anderson-Marshall Smartwatch",
+    "category": "Smartwatch",
+    "price": 48897,
+    "features": [
+      "Bluetooth",
+      "Heart Rate Monitor",
+      "SpO2"
+    ],
+    "brand": "Travis, Larson and Dodson",
+    "availability": false,
+    "specifications": {
+      "warranty": "3 year(s)",
+      "color": "Red",
+      "model": "JC-986"
+    }
+  },
+  {
+    "id": "P0045",
+    "name": "Manning Group Laptop",
+    "category": "Laptop",
+    "price": 22256,
+    "features": [
+      "512GB SSD",
+      "Windows 11",
+      "Backlit Keyboard"
+    ],
+    "brand": "Green-Wright",
+    "availability": true,
+    "specifications": {
+      "warranty": "1 year(s)",
+      "color": "LightSalmon",
+      "model": "rC-873"
+    }
+  },
+  {
+    "id": "P0046",
+    "name": "Reeves and Sons Smartphone",
+    "category": "Smartphone",
+    "price": 55963,
+    "features": [
+      "128GB Storage",
+      "5G",
+      "AMOLED Display",
+      "Dual SIM",
+      "Fast Charging"
+    ],
+    "brand": "Rogers-Orozco",
+    "availability": false,
+    "specifications": {
+      "warranty": "1 year(s)",
+      "color": "Cyan",
+      "model": "yS-223"
+    }
+  },
+  {
+    "id": "P0047",
+    "name": "Mccarthy Inc Laptop",
+    "category": "Laptop",
+    "price": 31153,
+    "features": [
+      "Backlit Keyboard",
+      "Intel i5",
+      "Full HD"
+    ],
+    "brand": "Russell-Daniels",
+    "availability": true,
+    "specifications": {
+      "warranty": "1 year(s)",
+      "color": "PapayaWhip",
+      "model": "yX-036"
+    }
+  },
+  {
+    "id": "P0048",
+    "name": "Shah, Smith and Gilmore Smartwatch",
+    "category": "Smartwatch",
+    "price": 27312,
+    "features": [
+      "Sleep Tracking",
+      "Bluetooth",
+      "SpO2",
+      "Heart Rate Monitor"
+    ],
+    "brand": "James, Smith and Bell",
+    "availability": false,
+    "specifications": {
+      "warranty": "3 year(s)",
+      "color": "Orange",
+      "model": "ZM-688"
+    }
+  },
+  {
+    "id": "P0049",
+    "name": "Freeman LLC Tablet",
+    "category": "Tablet",
+    "price": 54385,
+    "features": [
+      "Expandable Storage",
+      "Wi-Fi + LTE",
+      "10.1-inch Display",
+      "Android",
+      "Stylus Support"
+    ],
+    "brand": "Tucker-Price",
+    "availability": true,
+    "specifications": {
+      "warranty": "3 year(s)",
+      "color": "PaleGreen",
+      "model": "NI-272"
+    }
+  },
+  {
+    "id": "P0050",
+    "name": "Meadows PLC Smartphone",
+    "category": "Smartphone",
+    "price": 7013,
+    "features": [
+      "Fingerprint Sensor",
+      "Fast Charging",
+      "AMOLED Display"
+    ],
+    "brand": "Alvarado, Miller and Patterson",
+    "availability": false,
+    "specifications": {
+      "warranty": "2 year(s)",
+      "color": "SandyBrown",
+      "model": "yu-204"
+    }
+  },
+  {
+    "id": "P0051",
+    "name": "Gibson LLC Tablet",
+    "category": "Tablet",
+    "price": 69032,
+    "features": [
+      "Android",
+      "Expandable Storage",
+      "Stylus Support"
+    ],
+    "brand": "Ramirez-Bean",
+    "availability": false,
+    "specifications": {
+      "warranty": "1 year(s)",
+      "color": "PeachPuff",
+      "model": "bV-417"
+    }
+  },
+  {
+    "id": "P0052",
+    "name": "Williams, Crane and Walker Laptop",
+    "category": "Laptop",
+    "price": 2220,
+    "features": [
+      "Full HD",
+      "512GB SSD",
+      "Intel i5",
+      "Windows 11",
+      "8GB RAM"
+    ],
+    "brand": "Harrington Ltd",
+    "availability": false,
+    "specifications": {
+      "warranty": "3 year(s)",
+      "color": "BlueViolet",
+      "model": "bN-033"
+    }
+  },
+  {
+    "id": "P0053",
+    "name": "Allen Group Smartphone",
+    "category": "Smartphone",
+    "price": 18333,
+    "features": [
+      "AMOLED Display",
+      "Fingerprint Sensor",
+      "128GB Storage",
+      "Fast Charging",
+      "5G"
+    ],
+    "brand": "Wilson, Gould and Marshall",
+    "availability": false,
+    "specifications": {
+      "warranty": "2 year(s)",
+      "color": "LightCyan",
+      "model": "MV-529"
+    }
+  },
+  {
+    "id": "P0054",
+    "name": "Wilson, Weiss and Oconnell Smartphone",
+    "category": "Smartphone",
+    "price": 74666,
+    "features": [
+      "5G",
+      "Fast Charging",
+      "Fingerprint Sensor"
+    ],
+    "brand": "Lane LLC",
+    "availability": true,
+    "specifications": {
+      "warranty": "3 year(s)",
+      "color": "OldLace",
+      "model": "LS-631"
+    }
+  },
+  {
+    "id": "P0055",
+    "name": "Sanchez, Terry and Turner Tablet",
+    "category": "Tablet",
+    "price": 41445,
+    "features": [
+      "Expandable Storage",
+      "10.1-inch Display",
+      "Wi-Fi + LTE",
+      "Stylus Support"
+    ],
+    "brand": "Burke, Martinez and Riggs",
+    "availability": true,
+    "specifications": {
+      "warranty": "2 year(s)",
+      "color": "BlueViolet",
+      "model": "Qx-586"
+    }
+  },
+  {
+    "id": "P0056",
+    "name": "Hunter LLC Tablet",
+    "category": "Tablet",
+    "price": 44236,
+    "features": [
+      "Android",
+      "5000mAh Battery",
+      "Stylus Support",
+      "Wi-Fi + LTE"
+    ],
+    "brand": "Atkinson Group",
+    "availability": false,
+    "specifications": {
+      "warranty": "3 year(s)",
+      "color": "DarkMagenta",
+      "model": "Tj-657"
+    }
+  },
+  {
+    "id": "P0057",
+    "name": "Thompson-Boyd Headphones",
+    "category": "Headphones",
+    "price": 13113,
+    "features": [
+      "20hr Battery",
+      "Bass Boosted",
+      "Over-Ear",
+      "Noise Cancellation"
+    ],
+    "brand": "Nelson, Morton and Medina",
+    "availability": true,
+    "specifications": {
+      "warranty": "3 year(s)",
+      "color": "SkyBlue",
+      "model": "ru-769"
+    }
+  },
+  {
+    "id": "P0058",
+    "name": "Rivas Inc Smartphone",
+    "category": "Smartphone",
+    "price": 31443,
+    "features": [
+      "5G",
+      "Dual SIM",
+      "Fingerprint Sensor"
+    ],
+    "brand": "Keith-Sanchez",
+    "availability": true,
+    "specifications": {
+      "warranty": "2 year(s)",
+      "color": "SandyBrown",
+      "model": "vb-996"
+    }
+  },
+  {
+    "id": "P0059",
+    "name": "Rosales-White Tablet",
+    "category": "Tablet",
+    "price": 11544,
+    "features": [
+      "Android",
+      "Expandable Storage",
+      "Stylus Support",
+      "Wi-Fi + LTE"
+    ],
+    "brand": "Kelly LLC",
+    "availability": false,
+    "specifications": {
+      "warranty": "2 year(s)",
+      "color": "MediumSpringGreen",
+      "model": "Ja-494"
+    }
+  },
+  {
+    "id": "P0060",
+    "name": "Vaughan, Miller and Cortez Laptop",
+    "category": "Laptop",
+    "price": 33978,
+    "features": [
+      "Windows 11",
+      "8GB RAM",
+      "Full HD"
+    ],
+    "brand": "Peters-Allen",
+    "availability": false,
+    "specifications": {
+      "warranty": "1 year(s)",
+      "color": "Sienna",
+      "model": "fs-770"
+    }
+  },
+  {
+    "id": "P0061",
+    "name": "Sullivan and Sons Headphones",
+    "category": "Headphones",
+    "price": 69888,
+    "features": [
+      "Noise Cancellation",
+      "20hr Battery",
+      "Bluetooth 5.0",
+      "Bass Boosted"
+    ],
+    "brand": "Beck-Wood",
+    "availability": false,
+    "specifications": {
+      "warranty": "1 year(s)",
+      "color": "Wheat",
+      "model": "vw-568"
+    }
+  },
+  {
+    "id": "P0062",
+    "name": "Chavez, Parker and Hall Laptop",
+    "category": "Laptop",
+    "price": 71615,
+    "features": [
+      "Full HD",
+      "Intel i5",
+      "Backlit Keyboard",
+      "Windows 11",
+      "512GB SSD"
+    ],
+    "brand": "Lee, Wilson and Herrera",
+    "availability": false,
+    "specifications": {
+      "warranty": "1 year(s)",
+      "color": "GhostWhite",
+      "model": "rU-337"
+    }
+  },
+  {
+    "id": "P0063",
+    "name": "Bray, Warren and Campbell Laptop",
+    "category": "Laptop",
+    "price": 60990,
+    "features": [
+      "512GB SSD",
+      "Intel i5",
+      "Backlit Keyboard",
+      "Full HD"
+    ],
+    "brand": "Wall LLC",
+    "availability": true,
+    "specifications": {
+      "warranty": "2 year(s)",
+      "color": "Khaki",
+      "model": "aT-524"
+    }
+  },
+  {
+    "id": "P0064",
+    "name": "Martinez, Williams and Brown Laptop",
+    "category": "Laptop",
+    "price": 12154,
+    "features": [
+      "Intel i5",
+      "512GB SSD",
+      "Windows 11",
+      "Full HD",
+      "Backlit Keyboard"
+    ],
+    "brand": "Terry-Martinez",
+    "availability": true,
+    "specifications": {
+      "warranty": "1 year(s)",
+      "color": "SlateGray",
+      "model": "sE-109"
+    }
+  },
+  {
+    "id": "P0065",
+    "name": "Alexander-Lopez Headphones",
+    "category": "Headphones",
+    "price": 32310,
+    "features": [
+      "Bass Boosted",
+      "Bluetooth 5.0",
+      "20hr Battery",
+      "Noise Cancellation"
+    ],
+    "brand": "King Group",
+    "availability": false,
+    "specifications": {
+      "warranty": "2 year(s)",
+      "color": "DarkOrange",
+      "model": "eK-167"
+    }
+  },
+  {
+    "id": "P0066",
+    "name": "Parks, Hernandez and Shepherd Smartphone",
+    "category": "Smartphone",
+    "price": 73120,
+    "features": [
+      "Fast Charging",
+      "Dual SIM",
+      "5G",
+      "128GB Storage"
+    ],
+    "brand": "Miller-Wright",
+    "availability": false,
+    "specifications": {
+      "warranty": "3 year(s)",
+      "color": "PapayaWhip",
+      "model": "oX-999"
+    }
+  },
+  {
+    "id": "P0067",
+    "name": "James, Kerr and Evans Smartwatch",
+    "category": "Smartwatch",
+    "price": 77455,
+    "features": [
+      "Step Counter",
+      "SpO2",
+      "Sleep Tracking",
+      "Heart Rate Monitor"
+    ],
+    "brand": "Branch, Torres and Oliver",
+    "availability": false,
+    "specifications": {
+      "warranty": "2 year(s)",
+      "color": "DarkGreen",
+      "model": "Qf-334"
+    }
+  },
+  {
+    "id": "P0068",
+    "name": "Allen PLC Tablet",
+    "category": "Tablet",
+    "price": 73581,
+    "features": [
+      "Stylus Support",
+      "Android",
+      "5000mAh Battery",
+      "Expandable Storage",
+      "Wi-Fi + LTE"
+    ],
+    "brand": "Moore Group",
+    "availability": false,
+    "specifications": {
+      "warranty": "1 year(s)",
+      "color": "RoyalBlue",
+      "model": "co-974"
+    }
+  },
+  {
+    "id": "P0069",
+    "name": "Mann-Warner Laptop",
+    "category": "Laptop",
+    "price": 46056,
+    "features": [
+      "Windows 11",
+      "Backlit Keyboard",
+      "512GB SSD",
+      "Full HD",
+      "8GB RAM"
+    ],
+    "brand": "Jones-Hall",
+    "availability": true,
+    "specifications": {
+      "warranty": "2 year(s)",
+      "color": "LightGray",
+      "model": "hI-936"
+    }
+  },
+  {
+    "id": "P0070",
+    "name": "Holland LLC Tablet",
+    "category": "Tablet",
+    "price": 75974,
+    "features": [
+      "10.1-inch Display",
+      "5000mAh Battery",
+      "Android",
+      "Expandable Storage",
+      "Stylus Support"
+    ],
+    "brand": "Jones and Sons",
+    "availability": true,
+    "specifications": {
+      "warranty": "1 year(s)",
+      "color": "Linen",
+      "model": "Ch-994"
+    }
+  },
+  {
+    "id": "P0071",
+    "name": "Barker-Lyons Smartphone",
+    "category": "Smartphone",
+    "price": 51688,
+    "features": [
+      "5G",
+      "Fast Charging",
+      "AMOLED Display",
+      "128GB Storage"
+    ],
+    "brand": "Mason-Snyder",
+    "availability": false,
+    "specifications": {
+      "warranty": "2 year(s)",
+      "color": "Cyan",
+      "model": "Vu-906"
+    }
+  },
+  {
+    "id": "P0072",
+    "name": "Wright, Davis and Hayden Laptop",
+    "category": "Laptop",
+    "price": 35064,
+    "features": [
+      "Backlit Keyboard",
+      "8GB RAM",
+      "Full HD"
+    ],
+    "brand": "Matthews, Smith and Hubbard",
+    "availability": false,
+    "specifications": {
+      "warranty": "1 year(s)",
+      "color": "LightGreen",
+      "model": "EH-902"
+    }
+  },
+  {
+    "id": "P0073",
+    "name": "Ramos, Ramirez and Shea Smartwatch",
+    "category": "Smartwatch",
+    "price": 7275,
+    "features": [
+      "Heart Rate Monitor",
+      "Bluetooth",
+      "SpO2"
+    ],
+    "brand": "Walters-Vasquez",
+    "availability": true,
+    "specifications": {
+      "warranty": "1 year(s)",
+      "color": "DarkGoldenRod",
+      "model": "vu-756"
+    }
+  },
+  {
+    "id": "P0074",
+    "name": "Garcia, Martin and Jenkins Headphones",
+    "category": "Headphones",
+    "price": 64069,
+    "features": [
+      "Noise Cancellation",
+      "20hr Battery",
+      "Bluetooth 5.0",
+      "Foldable",
+      "Over-Ear"
+    ],
+    "brand": "Roberts-Landry",
+    "availability": false,
+    "specifications": {
+      "warranty": "1 year(s)",
+      "color": "Blue",
+      "model": "qu-715"
+    }
+  },
+  {
+    "id": "P0075",
+    "name": "Cordova Group Tablet",
+    "category": "Tablet",
+    "price": 17011,
+    "features": [
+      "Wi-Fi + LTE",
+      "10.1-inch Display",
+      "Expandable Storage"
+    ],
+    "brand": "Bryan, Smith and Booth",
+    "availability": false,
+    "specifications": {
+      "warranty": "3 year(s)",
+      "color": "SandyBrown",
+      "model": "Hx-603"
+    }
+  },
+  {
+    "id": "P0076",
+    "name": "Avila, Garrett and Wolf Laptop",
+    "category": "Laptop",
+    "price": 53989,
+    "features": [
+      "512GB SSD",
+      "8GB RAM",
+      "Windows 11",
+      "Full HD",
+      "Backlit Keyboard"
+    ],
+    "brand": "Adams and Sons",
+    "availability": true,
+    "specifications": {
+      "warranty": "3 year(s)",
+      "color": "LightSlateGray",
+      "model": "bO-771"
+    }
+  },
+  {
+    "id": "P0077",
+    "name": "Lloyd, Mckinney and Collins Smartwatch",
+    "category": "Smartwatch",
+    "price": 47507,
+    "features": [
+      "Step Counter",
+      "Sleep Tracking",
+      "SpO2",
+      "Waterproof",
+      "Heart Rate Monitor"
+    ],
+    "brand": "Tran Inc",
+    "availability": true,
+    "specifications": {
+      "warranty": "2 year(s)",
+      "color": "Ivory",
+      "model": "Pj-171"
+    }
+  },
+  {
+    "id": "P0078",
+    "name": "Cantu-Carter Laptop",
+    "category": "Laptop",
+    "price": 15832,
+    "features": [
+      "Intel i5",
+      "Backlit Keyboard",
+      "512GB SSD",
+      "Full HD"
+    ],
+    "brand": "Hill, Davenport and Baird",
+    "availability": true,
+    "specifications": {
+      "warranty": "3 year(s)",
+      "color": "LemonChiffon",
+      "model": "ym-782"
+    }
+  },
+  {
+    "id": "P0079",
+    "name": "Romero, Suarez and Shields Tablet",
+    "category": "Tablet",
+    "price": 37399,
+    "features": [
+      "Expandable Storage",
+      "Android",
+      "5000mAh Battery",
+      "Stylus Support",
+      "Wi-Fi + LTE"
+    ],
+    "brand": "Barton-Dickerson",
+    "availability": false,
+    "specifications": {
+      "warranty": "1 year(s)",
+      "color": "MediumSpringGreen",
+      "model": "sU-840"
+    }
+  },
+  {
+    "id": "P0080",
+    "name": "Monroe-Carpenter Smartwatch",
+    "category": "Smartwatch",
+    "price": 38558,
+    "features": [
+      "Heart Rate Monitor",
+      "Step Counter",
+      "Waterproof",
+      "Bluetooth"
+    ],
+    "brand": "Burns, Hernandez and Ryan",
+    "availability": true,
+    "specifications": {
+      "warranty": "2 year(s)",
+      "color": "MediumTurquoise",
+      "model": "yD-588"
+    }
+  },
+  {
+    "id": "P0081",
+    "name": "Kane-Pollard Smartphone",
+    "category": "Smartphone",
+    "price": 25833,
+    "features": [
+      "5G",
+      "AMOLED Display",
+      "Fingerprint Sensor",
+      "128GB Storage"
+    ],
+    "brand": "Armstrong and Sons",
+    "availability": false,
+    "specifications": {
+      "warranty": "3 year(s)",
+      "color": "PaleVioletRed",
+      "model": "TZ-057"
+    }
+  },
+  {
+    "id": "P0082",
+    "name": "Hughes-Alvarado Smartphone",
+    "category": "Smartphone",
+    "price": 74847,
+    "features": [
+      "Fingerprint Sensor",
+      "5G",
+      "Dual SIM"
+    ],
+    "brand": "Pollard, Simpson and Johnson",
+    "availability": true,
+    "specifications": {
+      "warranty": "3 year(s)",
+      "color": "SteelBlue",
+      "model": "Cg-951"
+    }
+  },
+  {
+    "id": "P0083",
+    "name": "Lozano, Smith and Thomas Laptop",
+    "category": "Laptop",
+    "price": 66037,
+    "features": [
+      "512GB SSD",
+      "Backlit Keyboard",
+      "Full HD",
+      "Windows 11",
+      "8GB RAM"
+    ],
+    "brand": "Booker, Jones and Harrington",
+    "availability": true,
+    "specifications": {
+      "warranty": "2 year(s)",
+      "color": "LightGray",
+      "model": "Pf-596"
+    }
+  },
+  {
+    "id": "P0084",
+    "name": "Phelps-Villarreal Headphones",
+    "category": "Headphones",
+    "price": 55004,
+    "features": [
+      "Bluetooth 5.0",
+      "Over-Ear",
+      "20hr Battery",
+      "Bass Boosted",
+      "Foldable"
+    ],
+    "brand": "Finley-Sims",
+    "availability": false,
+    "specifications": {
+      "warranty": "3 year(s)",
+      "color": "SlateBlue",
+      "model": "ep-809"
+    }
+  },
+  {
+    "id": "P0085",
+    "name": "Cohen, Mitchell and Perez Tablet",
+    "category": "Tablet",
+    "price": 45356,
+    "features": [
+      "5000mAh Battery",
+      "Android",
+      "Wi-Fi + LTE",
+      "Stylus Support"
+    ],
+    "brand": "Hamilton Inc",
+    "availability": false,
+    "specifications": {
+      "warranty": "1 year(s)",
+      "color": "DarkGreen",
+      "model": "bc-724"
+    }
+  },
+  {
+    "id": "P0086",
+    "name": "Flynn-Carter Smartwatch",
+    "category": "Smartwatch",
+    "price": 27241,
+    "features": [
+      "SpO2",
+      "Waterproof",
+      "Heart Rate Monitor",
+      "Bluetooth"
+    ],
+    "brand": "Jordan-Sanchez",
+    "availability": true,
+    "specifications": {
+      "warranty": "3 year(s)",
+      "color": "PaleVioletRed",
+      "model": "lf-922"
+    }
+  },
+  {
+    "id": "P0087",
+    "name": "Pitts, Harvey and Allen Laptop",
+    "category": "Laptop",
+    "price": 38240,
+    "features": [
+      "Full HD",
+      "Windows 11",
+      "Intel i5",
+      "8GB RAM",
+      "Backlit Keyboard"
+    ],
+    "brand": "Thomas, Murray and King",
+    "availability": false,
+    "specifications": {
+      "warranty": "1 year(s)",
+      "color": "LightCyan",
+      "model": "RI-074"
+    }
+  },
+  {
+    "id": "P0088",
+    "name": "Jones LLC Smartphone",
+    "category": "Smartphone",
+    "price": 25518,
+    "features": [
+      "Dual SIM",
+      "Fingerprint Sensor",
+      "5G",
+      "Fast Charging"
+    ],
+    "brand": "Evans, Hayden and Vaughn",
+    "availability": true,
+    "specifications": {
+      "warranty": "1 year(s)",
+      "color": "SaddleBrown",
+      "model": "Eg-436"
+    }
+  },
+  {
+    "id": "P0089",
+    "name": "James LLC Tablet",
+    "category": "Tablet",
+    "price": 40289,
+    "features": [
+      "Stylus Support",
+      "Android",
+      "10.1-inch Display",
+      "Expandable Storage",
+      "5000mAh Battery"
+    ],
+    "brand": "Phillips, Lyons and Johnson",
+    "availability": false,
+    "specifications": {
+      "warranty": "2 year(s)",
+      "color": "Orchid",
+      "model": "RX-409"
+    }
+  },
+  {
+    "id": "P0090",
+    "name": "Beltran, Lozano and Mcgee Laptop",
+    "category": "Laptop",
+    "price": 46656,
+    "features": [
+      "8GB RAM",
+      "Intel i5",
+      "Backlit Keyboard"
+    ],
+    "brand": "Parsons-Hall",
+    "availability": true,
+    "specifications": {
+      "warranty": "1 year(s)",
+      "color": "MidnightBlue",
+      "model": "qR-339"
+    }
+  },
+  {
+    "id": "P0091",
+    "name": "Saunders, Becker and Taylor Laptop",
+    "category": "Laptop",
+    "price": 66453,
+    "features": [
+      "Full HD",
+      "8GB RAM",
+      "512GB SSD"
+    ],
+    "brand": "Berger Ltd",
+    "availability": true,
+    "specifications": {
+      "warranty": "3 year(s)",
+      "color": "BlueViolet",
+      "model": "Lx-470"
+    }
+  },
+  {
+    "id": "P0092",
+    "name": "Anderson, Browning and Murphy Smartphone",
+    "category": "Smartphone",
+    "price": 13163,
+    "features": [
+      "Dual SIM",
+      "Fingerprint Sensor",
+      "Fast Charging"
+    ],
+    "brand": "Thompson-Anderson",
+    "availability": true,
+    "specifications": {
+      "warranty": "3 year(s)",
+      "color": "Yellow",
+      "model": "rk-588"
+    }
+  },
+  {
+    "id": "P0093",
+    "name": "Sloan-Raymond Laptop",
+    "category": "Laptop",
+    "price": 61048,
+    "features": [
+      "Intel i5",
+      "Full HD",
+      "Backlit Keyboard",
+      "512GB SSD"
+    ],
+    "brand": "Francis-Morgan",
+    "availability": true,
+    "specifications": {
+      "warranty": "3 year(s)",
+      "color": "DarkOrange",
+      "model": "Wo-712"
+    }
+  },
+  {
+    "id": "P0094",
+    "name": "Ramsey, Whitney and Coffey Smartwatch",
+    "category": "Smartwatch",
+    "price": 29234,
+    "features": [
+      "Heart Rate Monitor",
+      "Sleep Tracking",
+      "SpO2",
+      "Step Counter",
+      "Waterproof"
+    ],
+    "brand": "Diaz, Gibbs and Smith",
+    "availability": true,
+    "specifications": {
+      "warranty": "3 year(s)",
+      "color": "WhiteSmoke",
+      "model": "RV-175"
+    }
+  },
+  {
+    "id": "P0095",
+    "name": "Baker, James and Little Smartwatch",
+    "category": "Smartwatch",
+    "price": 22516,
+    "features": [
+      "Step Counter",
+      "Bluetooth",
+      "Waterproof"
+    ],
+    "brand": "Rodriguez-Hall",
+    "availability": false,
+    "specifications": {
+      "warranty": "1 year(s)",
+      "color": "Bisque",
+      "model": "No-985"
+    }
+  },
+  {
+    "id": "P0096",
+    "name": "Brown, Colon and Blankenship Headphones",
+    "category": "Headphones",
+    "price": 39761,
+    "features": [
+      "Over-Ear",
+      "Foldable",
+      "Noise Cancellation",
+      "Bass Boosted",
+      "20hr Battery"
+    ],
+    "brand": "Banks-Wilson",
+    "availability": false,
+    "specifications": {
+      "warranty": "3 year(s)",
+      "color": "Brown",
+      "model": "hg-047"
+    }
+  },
+  {
+    "id": "P0097",
+    "name": "Clay and Sons Tablet",
+    "category": "Tablet",
+    "price": 27927,
+    "features": [
+      "10.1-inch Display",
+      "Expandable Storage",
+      "Stylus Support",
+      "Wi-Fi + LTE"
+    ],
+    "brand": "Chavez-Santiago",
+    "availability": true,
+    "specifications": {
+      "warranty": "2 year(s)",
+      "color": "Yellow",
+      "model": "AP-692"
+    }
+  },
+  {
+    "id": "P0098",
+    "name": "Bass PLC Headphones",
+    "category": "Headphones",
+    "price": 11358,
+    "features": [
+      "Bluetooth 5.0",
+      "Over-Ear",
+      "20hr Battery"
+    ],
+    "brand": "Crosby-Ramirez",
+    "availability": false,
+    "specifications": {
+      "warranty": "1 year(s)",
+      "color": "NavajoWhite",
+      "model": "px-377"
+    }
+  },
+  {
+    "id": "P0099",
+    "name": "Pollard LLC Laptop",
+    "category": "Laptop",
+    "price": 41856,
+    "features": [
+      "Backlit Keyboard",
+      "Intel i5",
+      "Windows 11",
+      "512GB SSD",
+      "8GB RAM"
+    ],
+    "brand": "Winters, Newman and Brown",
+    "availability": true,
+    "specifications": {
+      "warranty": "2 year(s)",
+      "color": "LightSalmon",
+      "model": "fQ-317"
+    }
+  },
+  {
+    "id": "P0100",
+    "name": "May PLC Smartphone",
+    "category": "Smartphone",
+    "price": 34815,
+    "features": [
+      "Dual SIM",
+      "5G",
+      "128GB Storage"
+    ],
+    "brand": "Williams LLC",
+    "availability": false,
+    "specifications": {
+      "warranty": "3 year(s)",
+      "color": "LemonChiffon",
+      "model": "eW-293"
+    }
+  },
+  {
+    "id": "P0101",
+    "name": "Clark, Robinson and Kane Smartwatch",
+    "category": "Smartwatch",
+    "price": 24961,
+    "features": [
+      "Waterproof",
+      "Step Counter",
+      "Sleep Tracking",
+      "SpO2"
+    ],
+    "brand": "Schroeder-Kramer",
+    "availability": false,
+    "specifications": {
+      "warranty": "3 year(s)",
+      "color": "AliceBlue",
+      "model": "Iq-422"
+    }
+  },
+  {
+    "id": "P0102",
+    "name": "Rodriguez Inc Laptop",
+    "category": "Laptop",
+    "price": 13958,
+    "features": [
+      "Intel i5",
+      "Backlit Keyboard",
+      "Windows 11",
+      "512GB SSD"
+    ],
+    "brand": "Smith and Sons",
+    "availability": true,
+    "specifications": {
+      "warranty": "1 year(s)",
+      "color": "MediumBlue",
+      "model": "di-024"
+    }
+  },
+  {
+    "id": "P0103",
+    "name": "Fisher, Wilson and Brown Smartphone",
+    "category": "Smartphone",
+    "price": 55954,
+    "features": [
+      "Fast Charging",
+      "AMOLED Display",
+      "128GB Storage",
+      "Fingerprint Sensor",
+      "Dual SIM"
+    ],
+    "brand": "Strickland-Palmer",
+    "availability": false,
+    "specifications": {
+      "warranty": "1 year(s)",
+      "color": "DarkMagenta",
+      "model": "Nc-783"
+    }
+  },
+  {
+    "id": "P0104",
+    "name": "Logan, Camacho and Boyd Smartphone",
+    "category": "Smartphone",
+    "price": 35081,
+    "features": [
+      "Dual SIM",
+      "Fast Charging",
+      "128GB Storage",
+      "AMOLED Display"
+    ],
+    "brand": "Schneider-Johnson",
+    "availability": false,
+    "specifications": {
+      "warranty": "2 year(s)",
+      "color": "Silver",
+      "model": "FT-661"
+    }
+  },
+  {
+    "id": "P0105",
+    "name": "Jones-Miller Smartwatch",
+    "category": "Smartwatch",
+    "price": 26585,
+    "features": [
+      "Sleep Tracking",
+      "Waterproof",
+      "Step Counter",
+      "Bluetooth",
+      "Heart Rate Monitor"
+    ],
+    "brand": "Hernandez, Martinez and Weber",
+    "availability": true,
+    "specifications": {
+      "warranty": "1 year(s)",
+      "color": "MediumOrchid",
+      "model": "sD-698"
+    }
+  },
+  {
+    "id": "P0106",
+    "name": "Jacobs, Garcia and Miles Smartphone",
+    "category": "Smartphone",
+    "price": 73986,
+    "features": [
+      "AMOLED Display",
+      "Fast Charging",
+      "Fingerprint Sensor"
+    ],
+    "brand": "Curtis, Mack and Le",
+    "availability": true,
+    "specifications": {
+      "warranty": "1 year(s)",
+      "color": "IndianRed",
+      "model": "Av-673"
+    }
+  },
+  {
+    "id": "P0107",
+    "name": "Ross-Blair Tablet",
+    "category": "Tablet",
+    "price": 33364,
+    "features": [
+      "Stylus Support",
+      "Wi-Fi + LTE",
+      "10.1-inch Display",
+      "Expandable Storage",
+      "5000mAh Battery"
+    ],
+    "brand": "Simmons-Ortega",
+    "availability": true,
+    "specifications": {
+      "warranty": "1 year(s)",
+      "color": "Navy",
+      "model": "ff-271"
+    }
+  },
+  {
+    "id": "P0108",
+    "name": "Reynolds Ltd Smartwatch",
+    "category": "Smartwatch",
+    "price": 62481,
+    "features": [
+      "Bluetooth",
+      "Heart Rate Monitor",
+      "Step Counter"
+    ],
+    "brand": "Watson, Anderson and Brown",
+    "availability": false,
+    "specifications": {
+      "warranty": "3 year(s)",
+      "color": "MediumPurple",
+      "model": "QW-165"
+    }
+  },
+  {
+    "id": "P0109",
+    "name": "Parrish-Griffith Smartphone",
+    "category": "Smartphone",
+    "price": 56458,
+    "features": [
+      "Fast Charging",
+      "5G",
+      "128GB Storage",
+      "AMOLED Display"
+    ],
+    "brand": "Burke-Bell",
+    "availability": true,
+    "specifications": {
+      "warranty": "2 year(s)",
+      "color": "Tan",
+      "model": "og-327"
+    }
+  },
+  {
+    "id": "P0110",
+    "name": "Bruce-Richardson Headphones",
+    "category": "Headphones",
+    "price": 68615,
+    "features": [
+      "Bluetooth 5.0",
+      "Noise Cancellation",
+      "Over-Ear",
+      "Bass Boosted",
+      "Foldable"
+    ],
+    "brand": "Andrews-Aguirre",
+    "availability": false,
+    "specifications": {
+      "warranty": "1 year(s)",
+      "color": "Bisque",
+      "model": "lr-940"
+    }
+  },
+  {
+    "id": "P0111",
+    "name": "Farmer, Dorsey and Bell Smartphone",
+    "category": "Smartphone",
+    "price": 41131,
+    "features": [
+      "Fingerprint Sensor",
+      "Fast Charging",
+      "5G",
+      "128GB Storage",
+      "AMOLED Display"
+    ],
+    "brand": "Kane PLC",
+    "availability": false,
+    "specifications": {
+      "warranty": "2 year(s)",
+      "color": "PaleGoldenRod",
+      "model": "fV-120"
+    }
+  },
+  {
+    "id": "P0112",
+    "name": "Lewis, Barnes and Peterson Tablet",
+    "category": "Tablet",
+    "price": 73227,
+    "features": [
+      "Android",
+      "Wi-Fi + LTE",
+      "Stylus Support",
+      "Expandable Storage"
+    ],
+    "brand": "Collins-Nguyen",
+    "availability": true,
+    "specifications": {
+      "warranty": "3 year(s)",
+      "color": "DarkBlue",
+      "model": "WN-022"
+    }
+  },
+  {
+    "id": "P0113",
+    "name": "Craig LLC Laptop",
+    "category": "Laptop",
+    "price": 32612,
+    "features": [
+      "8GB RAM",
+      "Intel i5",
+      "Backlit Keyboard",
+      "Full HD"
+    ],
+    "brand": "Stanley-Tucker",
+    "availability": false,
+    "specifications": {
+      "warranty": "2 year(s)",
+      "color": "Red",
+      "model": "WG-643"
+    }
+  },
+  {
+    "id": "P0114",
+    "name": "Reed Inc Headphones",
+    "category": "Headphones",
+    "price": 66922,
+    "features": [
+      "Bluetooth 5.0",
+      "20hr Battery",
+      "Over-Ear"
+    ],
+    "brand": "Gregory-Watkins",
+    "availability": true,
+    "specifications": {
+      "warranty": "2 year(s)",
+      "color": "Violet",
+      "model": "zM-403"
+    }
+  },
+  {
+    "id": "P0115",
+    "name": "Smith LLC Smartwatch",
+    "category": "Smartwatch",
+    "price": 70936,
+    "features": [
+      "SpO2",
+      "Heart Rate Monitor",
+      "Step Counter",
+      "Sleep Tracking"
+    ],
+    "brand": "Saunders LLC",
+    "availability": true,
+    "specifications": {
+      "warranty": "1 year(s)",
+      "color": "LightSteelBlue",
+      "model": "FV-510"
+    }
+  },
+  {
+    "id": "P0116",
+    "name": "Thompson-James Laptop",
+    "category": "Laptop",
+    "price": 36736,
+    "features": [
+      "Full HD",
+      "Backlit Keyboard",
+      "8GB RAM",
+      "512GB SSD"
+    ],
+    "brand": "Hall, Hansen and Barnett",
+    "availability": false,
+    "specifications": {
+      "warranty": "2 year(s)",
+      "color": "MidnightBlue",
+      "model": "Bb-160"
+    }
+  },
+  {
+    "id": "P0117",
+    "name": "Morse-Atkins Laptop",
+    "category": "Laptop",
+    "price": 72911,
+    "features": [
+      "Full HD",
+      "8GB RAM",
+      "512GB SSD"
+    ],
+    "brand": "Patterson, Sullivan and Bowman",
+    "availability": false,
+    "specifications": {
+      "warranty": "1 year(s)",
+      "color": "LightSteelBlue",
+      "model": "uk-160"
+    }
+  },
+  {
+    "id": "P0118",
+    "name": "Stevens, Norris and Cox Smartwatch",
+    "category": "Smartwatch",
+    "price": 58880,
+    "features": [
+      "Bluetooth",
+      "SpO2",
+      "Step Counter"
+    ],
+    "brand": "Richard-Sanchez",
+    "availability": true,
+    "specifications": {
+      "warranty": "3 year(s)",
+      "color": "PaleGoldenRod",
+      "model": "tV-816"
+    }
+  },
+  {
+    "id": "P0119",
+    "name": "Walker-Maxwell Smartphone",
+    "category": "Smartphone",
+    "price": 5793,
+    "features": [
+      "AMOLED Display",
+      "Dual SIM",
+      "128GB Storage"
+    ],
+    "brand": "Dixon Inc",
+    "availability": false,
+    "specifications": {
+      "warranty": "2 year(s)",
+      "color": "Wheat",
+      "model": "wU-835"
+    }
+  },
+  {
+    "id": "P0120",
+    "name": "Briggs, Young and Thomas Laptop",
+    "category": "Laptop",
+    "price": 21079,
+    "features": [
+      "Full HD",
+      "Backlit Keyboard",
+      "512GB SSD"
+    ],
+    "brand": "Thompson and Sons",
+    "availability": true,
+    "specifications": {
+      "warranty": "1 year(s)",
+      "color": "Crimson",
+      "model": "WK-277"
+    }
+  },
+  {
+    "id": "P0121",
+    "name": "Cole, Glass and Cunningham Smartwatch",
+    "category": "Smartwatch",
+    "price": 52139,
+    "features": [
+      "Bluetooth",
+      "Heart Rate Monitor",
+      "Step Counter",
+      "Sleep Tracking",
+      "SpO2"
+    ],
+    "brand": "Downs, Morris and Maddox",
+    "availability": true,
+    "specifications": {
+      "warranty": "2 year(s)",
+      "color": "Maroon",
+      "model": "EC-271"
+    }
+  },
+  {
+    "id": "P0122",
+    "name": "Turner, Hill and Brown Smartphone",
+    "category": "Smartphone",
+    "price": 62235,
+    "features": [
+      "128GB Storage",
+      "Dual SIM",
+      "Fast Charging",
+      "5G"
+    ],
+    "brand": "Jones, Murray and Johnson",
+    "availability": true,
+    "specifications": {
+      "warranty": "1 year(s)",
+      "color": "NavajoWhite",
+      "model": "NM-411"
+    }
+  },
+  {
+    "id": "P0123",
+    "name": "Cruz, Carpenter and Best Laptop",
+    "category": "Laptop",
+    "price": 47292,
+    "features": [
+      "Intel i5",
+      "Backlit Keyboard",
+      "Windows 11",
+      "512GB SSD",
+      "Full HD"
+    ],
+    "brand": "Huang, Cole and Pacheco",
+    "availability": true,
+    "specifications": {
+      "warranty": "2 year(s)",
+      "color": "Gold",
+      "model": "Gj-597"
+    }
+  },
+  {
+    "id": "P0124",
+    "name": "Hayes LLC Laptop",
+    "category": "Laptop",
+    "price": 15978,
+    "features": [
+      "Backlit Keyboard",
+      "Full HD",
+      "Intel i5"
+    ],
+    "brand": "Miller, Lucas and Williams",
+    "availability": false,
+    "specifications": {
+      "warranty": "3 year(s)",
+      "color": "Purple",
+      "model": "Nk-788"
+    }
+  },
+  {
+    "id": "P0125",
+    "name": "Watson-Campbell Smartphone",
+    "category": "Smartphone",
+    "price": 4874,
+    "features": [
+      "Fast Charging",
+      "AMOLED Display",
+      "Dual SIM",
+      "Fingerprint Sensor",
+      "128GB Storage"
+    ],
+    "brand": "Schroeder-Shelton",
+    "availability": false,
+    "specifications": {
+      "warranty": "2 year(s)",
+      "color": "CadetBlue",
+      "model": "gJ-515"
+    }
+  },
+  {
+    "id": "P0126",
+    "name": "Hughes, King and York Headphones",
+    "category": "Headphones",
+    "price": 48178,
+    "features": [
+      "Bass Boosted",
+      "Bluetooth 5.0",
+      "Over-Ear"
+    ],
+    "brand": "Marks, Cook and Aguilar",
+    "availability": true,
+    "specifications": {
+      "warranty": "3 year(s)",
+      "color": "DarkTurquoise",
+      "model": "iM-546"
+    }
+  },
+  {
+    "id": "P0127",
+    "name": "Hurley, Collins and Bennett Smartwatch",
+    "category": "Smartwatch",
+    "price": 7166,
+    "features": [
+      "Step Counter",
+      "SpO2",
+      "Sleep Tracking",
+      "Bluetooth"
+    ],
+    "brand": "Li-Santiago",
+    "availability": true,
+    "specifications": {
+      "warranty": "1 year(s)",
+      "color": "Violet",
+      "model": "xb-168"
+    }
+  },
+  {
+    "id": "P0128",
+    "name": "Parker-Bean Smartphone",
+    "category": "Smartphone",
+    "price": 44822,
+    "features": [
+      "Fast Charging",
+      "5G",
+      "Fingerprint Sensor",
+      "Dual SIM",
+      "128GB Storage"
+    ],
+    "brand": "Meza-Tucker",
+    "availability": false,
+    "specifications": {
+      "warranty": "1 year(s)",
+      "color": "Ivory",
+      "model": "sY-221"
+    }
+  },
+  {
+    "id": "P0129",
+    "name": "Romero PLC Smartphone",
+    "category": "Smartphone",
+    "price": 65155,
+    "features": [
+      "128GB Storage",
+      "AMOLED Display",
+      "Dual SIM",
+      "5G"
+    ],
+    "brand": "Stephenson, Johnson and Rogers",
+    "availability": true,
+    "specifications": {
+      "warranty": "1 year(s)",
+      "color": "DarkSeaGreen",
+      "model": "kl-962"
+    }
+  },
+  {
+    "id": "P0130",
+    "name": "Wise, Lamb and Martin Headphones",
+    "category": "Headphones",
+    "price": 54088,
+    "features": [
+      "Over-Ear",
+      "Noise Cancellation",
+      "Foldable",
+      "20hr Battery",
+      "Bluetooth 5.0"
+    ],
+    "brand": "Williams-Diaz",
+    "availability": true,
+    "specifications": {
+      "warranty": "2 year(s)",
+      "color": "LavenderBlush",
+      "model": "WV-794"
+    }
+  },
+  {
+    "id": "P0131",
+    "name": "Young-Allen Smartphone",
+    "category": "Smartphone",
+    "price": 36361,
+    "features": [
+      "Fast Charging",
+      "AMOLED Display",
+      "Dual SIM",
+      "Fingerprint Sensor",
+      "128GB Storage"
+    ],
+    "brand": "Mckee-Lee",
+    "availability": false,
+    "specifications": {
+      "warranty": "1 year(s)",
+      "color": "Purple",
+      "model": "GH-746"
+    }
+  },
+  {
+    "id": "P0132",
+    "name": "Burch-Montoya Tablet",
+    "category": "Tablet",
+    "price": 75583,
+    "features": [
+      "Expandable Storage",
+      "Stylus Support",
+      "10.1-inch Display",
+      "Wi-Fi + LTE"
+    ],
+    "brand": "Taylor, Wright and Davidson",
+    "availability": false,
+    "specifications": {
+      "warranty": "3 year(s)",
+      "color": "Navy",
+      "model": "hs-818"
+    }
+  },
+  {
+    "id": "P0133",
+    "name": "Hines LLC Smartphone",
+    "category": "Smartphone",
+    "price": 55515,
+    "features": [
+      "5G",
+      "Dual SIM",
+      "Fingerprint Sensor"
+    ],
+    "brand": "Whitehead-Hernandez",
+    "availability": false,
+    "specifications": {
+      "warranty": "2 year(s)",
+      "color": "PowderBlue",
+      "model": "wb-137"
+    }
+  },
+  {
+    "id": "P0134",
+    "name": "Brown-Shaw Smartwatch",
+    "category": "Smartwatch",
+    "price": 14738,
+    "features": [
+      "Waterproof",
+      "Heart Rate Monitor",
+      "Step Counter"
+    ],
+    "brand": "Hughes Inc",
+    "availability": false,
+    "specifications": {
+      "warranty": "2 year(s)",
+      "color": "Navy",
+      "model": "gT-305"
+    }
+  },
+  {
+    "id": "P0135",
+    "name": "Rogers, Thomas and Johnson Tablet",
+    "category": "Tablet",
+    "price": 56934,
+    "features": [
+      "5000mAh Battery",
+      "Stylus Support",
+      "Android",
+      "Wi-Fi + LTE",
+      "10.1-inch Display"
+    ],
+    "brand": "Horton-Taylor",
+    "availability": false,
+    "specifications": {
+      "warranty": "3 year(s)",
+      "color": "SeaShell",
+      "model": "fb-790"
+    }
+  },
+  {
+    "id": "P0136",
+    "name": "Lewis-Hernandez Laptop",
+    "category": "Laptop",
+    "price": 38665,
+    "features": [
+      "Windows 11",
+      "Intel i5",
+      "512GB SSD"
+    ],
+    "brand": "Lynch, Henderson and Parsons",
+    "availability": false,
+    "specifications": {
+      "warranty": "2 year(s)",
+      "color": "LavenderBlush",
+      "model": "pA-410"
+    }
+  },
+  {
+    "id": "P0137",
+    "name": "Bauer, Bryant and Rodriguez Headphones",
+    "category": "Headphones",
+    "price": 49536,
+    "features": [
+      "Bass Boosted",
+      "Over-Ear",
+      "20hr Battery"
+    ],
+    "brand": "Carlson-Smith",
+    "availability": true,
+    "specifications": {
+      "warranty": "2 year(s)",
+      "color": "Thistle",
+      "model": "sB-932"
+    }
+  },
+  {
+    "id": "P0138",
+    "name": "Mendez and Sons Smartphone",
+    "category": "Smartphone",
+    "price": 26877,
+    "features": [
+      "Fast Charging",
+      "Dual SIM",
+      "5G"
+    ],
+    "brand": "Butler, Beck and Miller",
+    "availability": true,
+    "specifications": {
+      "warranty": "1 year(s)",
+      "color": "MistyRose",
+      "model": "GY-188"
+    }
+  },
+  {
+    "id": "P0139",
+    "name": "Spencer, Myers and Harrison Smartphone",
+    "category": "Smartphone",
+    "price": 33924,
+    "features": [
+      "Fingerprint Sensor",
+      "5G",
+      "Dual SIM"
+    ],
+    "brand": "Hughes, Brooks and Burgess",
+    "availability": true,
+    "specifications": {
+      "warranty": "3 year(s)",
+      "color": "MintCream",
+      "model": "UQ-153"
+    }
+  },
+  {
+    "id": "P0140",
+    "name": "Garcia, Perkins and Sherman Headphones",
+    "category": "Headphones",
+    "price": 32538,
+    "features": [
+      "Bluetooth 5.0",
+      "20hr Battery",
+      "Noise Cancellation",
+      "Bass Boosted"
+    ],
+    "brand": "Williams PLC",
+    "availability": true,
+    "specifications": {
+      "warranty": "1 year(s)",
+      "color": "MediumSlateBlue",
+      "model": "Ol-277"
+    }
+  },
+  {
+    "id": "P0141",
+    "name": "Brown Group Tablet",
+    "category": "Tablet",
+    "price": 34852,
+    "features": [
+      "10.1-inch Display",
+      "5000mAh Battery",
+      "Stylus Support"
+    ],
+    "brand": "Carter Inc",
+    "availability": true,
+    "specifications": {
+      "warranty": "2 year(s)",
+      "color": "Green",
+      "model": "Gz-054"
+    }
+  },
+  {
+    "id": "P0142",
+    "name": "Kennedy, Johnson and Lucas Headphones",
+    "category": "Headphones",
+    "price": 79181,
+    "features": [
+      "Noise Cancellation",
+      "Bluetooth 5.0",
+      "Over-Ear",
+      "Bass Boosted"
+    ],
+    "brand": "Kelly-Norman",
+    "availability": true,
+    "specifications": {
+      "warranty": "3 year(s)",
+      "color": "MediumPurple",
+      "model": "Bz-415"
+    }
+  },
+  {
+    "id": "P0143",
+    "name": "Gonzales, Huber and Morgan Laptop",
+    "category": "Laptop",
+    "price": 70954,
+    "features": [
+      "Windows 11",
+      "8GB RAM",
+      "Backlit Keyboard"
+    ],
+    "brand": "Crawford Group",
+    "availability": false,
+    "specifications": {
+      "warranty": "2 year(s)",
+      "color": "NavajoWhite",
+      "model": "UB-841"
+    }
+  },
+  {
+    "id": "P0144",
+    "name": "Jordan and Sons Tablet",
+    "category": "Tablet",
+    "price": 79811,
+    "features": [
+      "Android",
+      "Expandable Storage",
+      "Stylus Support"
+    ],
+    "brand": "Carter, Garcia and Murphy",
+    "availability": true,
+    "specifications": {
+      "warranty": "3 year(s)",
+      "color": "LightYellow",
+      "model": "TB-479"
+    }
+  },
+  {
+    "id": "P0145",
+    "name": "Norris LLC Tablet",
+    "category": "Tablet",
+    "price": 41534,
+    "features": [
+      "5000mAh Battery",
+      "10.1-inch Display",
+      "Expandable Storage",
+      "Stylus Support"
+    ],
+    "brand": "Williams-Berg",
+    "availability": false,
+    "specifications": {
+      "warranty": "2 year(s)",
+      "color": "MidnightBlue",
+      "model": "OY-964"
+    }
+  },
+  {
+    "id": "P0146",
+    "name": "Jones Ltd Smartwatch",
+    "category": "Smartwatch",
+    "price": 66259,
+    "features": [
+      "Step Counter",
+      "SpO2",
+      "Waterproof",
+      "Heart Rate Monitor",
+      "Bluetooth"
+    ],
+    "brand": "Cox-Owen",
+    "availability": true,
+    "specifications": {
+      "warranty": "1 year(s)",
+      "color": "DimGray",
+      "model": "RY-029"
+    }
+  },
+  {
+    "id": "P0147",
+    "name": "Johnson-Jones Smartphone",
+    "category": "Smartphone",
+    "price": 78723,
+    "features": [
+      "128GB Storage",
+      "AMOLED Display",
+      "Fast Charging",
+      "Fingerprint Sensor",
+      "5G"
+    ],
+    "brand": "Diaz, Reyes and Bradley",
+    "availability": false,
+    "specifications": {
+      "warranty": "3 year(s)",
+      "color": "DeepSkyBlue",
+      "model": "CW-755"
+    }
+  },
+  {
+    "id": "P0148",
+    "name": "Berry PLC Tablet",
+    "category": "Tablet",
+    "price": 58386,
+    "features": [
+      "5000mAh Battery",
+      "10.1-inch Display",
+      "Stylus Support"
+    ],
+    "brand": "Sanders-Banks",
+    "availability": false,
+    "specifications": {
+      "warranty": "2 year(s)",
+      "color": "LightBlue",
+      "model": "FH-102"
+    }
+  },
+  {
+    "id": "P0149",
+    "name": "Mcintyre-Wilson Headphones",
+    "category": "Headphones",
+    "price": 56238,
+    "features": [
+      "Foldable",
+      "Bass Boosted",
+      "20hr Battery",
+      "Over-Ear"
+    ],
+    "brand": "Padilla-Lewis",
+    "availability": true,
+    "specifications": {
+      "warranty": "2 year(s)",
+      "color": "LightSlateGray",
+      "model": "ie-731"
+    }
+  },
+  {
+    "id": "P0150",
+    "name": "Thompson-Reeves Laptop",
+    "category": "Laptop",
+    "price": 42962,
+    "features": [
+      "Intel i5",
+      "Windows 11",
+      "512GB SSD",
+      "Full HD",
+      "Backlit Keyboard"
+    ],
+    "brand": "Cochran LLC",
+    "availability": true,
+    "specifications": {
+      "warranty": "1 year(s)",
+      "color": "MediumTurquoise",
+      "model": "st-188"
+    }
+  }
+]
