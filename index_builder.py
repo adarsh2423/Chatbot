@@ -14,7 +14,7 @@ def load_products():
         return json.load(f)
 
 def product_to_text(product):
-    return f"{product['name']} by {product['brand']}. Features: {', '.join(product['features'])}. Price: ₹{product['price']}. Specs: {product['specifications']}"
+    return f"{product['name']} by {product['brand']}. Features: {', '.join(product['features'])}. Price: ₹{product['price']}. Specs: {product['specifications']}. Description: {product['description']}"
 
 def build_index():
     products = load_products()

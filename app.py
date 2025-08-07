@@ -1,4 +1,4 @@
-from rule_based_bot import get_bot_response
+from chatbot import get_bot_response
 
 def run_chat():
     print("💬 Product ChatBot Ready! Ask me anything about products.")
